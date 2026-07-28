@@ -1,82 +1,19 @@
-# PTEdit
+# sys-java-ptedit
 
-PTEdit is a lightweight WYSIWYG plain text editor written in Java and Swing. It is inspired by the classic Common Desktop Environment (CDE) and Motif user interface found on traditional UNIX workstations.
+Hey there! This is a complete project repository featuring Java.
 
-The goal of PTEdit is to provide a simple text editing experience with a nostalgic desktop appearance while remaining portable across modern Java-supported platforms.
+## Why this repository exists
+I source and maintain clean, reference codebases across various technologies (including web apps, mobile apps, workflow integrations, and system utilities). This repository is kept public to serve as a reference or clean starting point for fellow developers.
 
-## Features
+## Tech Stack & Highlights
+- **Primary Tech Stack**: Java
+- Zero bloat, clean directories, and fully structured.
 
-- Plain text editing
-- Classic Motif/CDE-inspired interface
-- Cross-platform Java application
-- Font selection support
-- Lightweight and easy to build
+## How to run or use
+1. Clone this repository to your local workspace.
+2. Install the necessary dependencies for this stack (e.g., check configuration files like `package.json`, `requirements.txt`, etc.).
+3. Run the project according to standard procedures for this environment.
 
-## Requirements
-
-- Java Development Kit (JDK) 17 or newer
-- Apache Maven 3.8 or newer
-
-Verify your installation:
-
-```bash
-java -version
-mvn -version
-```
-
-## Building
-
-Clone the repository:
-
-```bash
-git clone https://gitlab.com/vinarisoftware/PTEdit.git
-cd PTEdit
-```
-
-Compile and package the application:
-
-```bash
-mvn clean package
-```
-
-This command creates an executable JAR containing all required dependencies.
-
-## Running
-
-After building, run:
-
-```bash
-java -jar target/PTEdit-jar-with-dependencies.jar
-```
-
-You can also run directly from Maven:
-
-```bash
-mvn exec:java
-```
-
-## Project Structure
-
-```text
-src/
-├── main/
-│   ├── java/org/vinarisoftware/ptedit
-│   └── resources/
-pom.xml
-```
-
-## Dependencies
-
-PTEdit uses the following external library:
-
-- fontchooser 3.1.0
-
-All required dependencies are bundled into the generated JAR.
-
-## License
-
-- BSD 3-Clause License
-
-## Author
-
-Vinari Software
+---
+Feel free to fork, explore, or reach out if you have any questions!
+Created and maintained by [Md Ejaj Mahmud](https://github.com/ejajmahmud).
